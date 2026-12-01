@@ -19,7 +19,7 @@ The lead said Ohio, but every source puts the business in **Sumerco, WV**. The G
 1. Sticky header: anchor nav, a **Text** button (sms:) and a **Call** button (tel:)
 2. Hero: truck photo, what the farm sells, a verbatim "no growth hormones nor additives" quote, call CTA
 3. Info strip: shop hours, truck days, payment, address (Maps link)
-4. Thanksgiving-week notice (from the 19 Nov 2026 post; remove after the holiday)
+4. (Thanksgiving-week notice removed 1 Dec 2026)
 5. The farm: cattle and horse photos, claims taken from the farm's own posts
 6. Price list: beef, lamb and pork per-lb prices from the 16 Nov 2026 price sheets
 7. Package deals and beef shares ($100–$1,000), and half/whole hanging-weight rates (15 Nov 2026)
